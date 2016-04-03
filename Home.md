@@ -1,0 +1,3 @@
+getLocalVisibleRect的作用是获取视图本身可见的坐标区域，坐标以自己的左上角为原点（0，0）
+getGlobalVisibleRect方法的作用是获取视图在屏幕坐标中的可视区域
+getGlobalVisibleRect方法的作用是获取视图在屏幕坐标系中的偏移量 以屏幕左上角为坐标原点
